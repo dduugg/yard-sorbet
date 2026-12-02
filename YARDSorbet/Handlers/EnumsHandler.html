@@ -6,7 +6,7 @@
 <title>
   Class: YARDSorbet::Handlers::EnumsHandler
   
-    &mdash; Documentation by YARD 0.9.45
+    &mdash; Documentation by YARD 0.9.46
   
 </title>
 
@@ -247,7 +247,7 @@
     <td>
       <pre class="code"><span class="info file"># File 'lib/yard-sorbet/handlers/enums_handler.rb', line 29</span>
 
-<span class='kw'>def</span> <span class='id identifier rubyid_const_assign_node?'>const_assign_node?</span><span class='lparen'>(</span><span class='id identifier rubyid_node'>node</span><span class='rparen'>)</span> <span class='op'>=</span> <span class='id identifier rubyid_node'>node</span><span class='period'>.</span><span class='id identifier rubyid_type'>type</span> <span class='op'>==</span> <span class='symbol'>:assign</span> <span class='op'>&amp;&amp;</span> <span class='id identifier rubyid_node'>node</span><span class='lbracket'>[</span><span class='int'>0</span><span class='rbracket'>]</span><span class='lbracket'>[</span><span class='int'>0</span><span class='rbracket'>]</span><span class='period'>.</span><span class='id identifier rubyid_type'>type</span> <span class='op'>==</span> <span class='symbol'>:const</span></pre>
+<span class='kw'>def</span> <span class='id identifier rubyid_const_assign_node?'>const_assign_node?</span><span class='lparen'>(</span><span class='id identifier rubyid_node'>node</span><span class='rparen'>)</span> <span class='op'>=</span> <span class='lparen'>(</span><span class='id identifier rubyid_node'>node</span><span class='period'>.</span><span class='id identifier rubyid_type'>type</span> <span class='op'>==</span> <span class='symbol'>:assign</span> <span class='op'>&amp;&amp;</span> <span class='id identifier rubyid_node'>node</span><span class='lbracket'>[</span><span class='int'>0</span><span class='rbracket'>]</span><span class='lbracket'>[</span><span class='int'>0</span><span class='rbracket'>]</span><span class='period'>.</span><span class='id identifier rubyid_type'>type</span> <span class='op'>==</span> <span class='symbol'>:const</span><span class='rparen'>)</span> <span class='op'>||</span> <span class='kw'>false</span></pre>
     </td>
   </tr>
 </table>
@@ -313,9 +313,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sun Nov  1 10:15:03 2026 by
+  Generated on Wed Dec  2 19:43:25 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>
