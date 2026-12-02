@@ -45,7 +45,7 @@ module YARDSorbet
 
     # Gets the node that a sorbet `sig` can be attached do, bypassing visibility modifiers and the like
     sig { params(node: YARD::Parser::Ruby::AstNode).returns(SigableNode) }
-    def self.get_method_node(node) = sigable_node?(node) ? node : node.jump(:def, :defs)
+    def self.get_method_node(node) = sigable_node?(node) ? T.cast(node, SigableNode) : node.jump(:def, :defs)
 
     # Find and return the adjacent node (ascending)
     # @raise [IndexError] if the node does not have an adjacent sibling (ascending)

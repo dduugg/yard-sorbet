@@ -26,7 +26,7 @@ module YARDSorbet
       private
 
       sig { params(node: YARD::Parser::Ruby::AstNode).returns(T::Boolean) }
-      def const_assign_node?(node) = node.type == :assign && node[0][0].type == :const
+      def const_assign_node?(node) = (node.type == :assign && node[0][0].type == :const) || false
     end
   end
 end

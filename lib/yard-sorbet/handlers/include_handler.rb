@@ -26,7 +26,9 @@ module YARDSorbet
       # @return the namespace object that is including the module
       sig { returns(YARD::CodeObjects::NamespaceObject) }
       def included_in
-        statement.namespace ? YARD::CodeObjects::Proxy.new(namespace, statement.namespace.source) : namespace
+        return namespace unless statement.namespace
+
+        T.cast(YARD::CodeObjects::Proxy.new(namespace, statement.namespace.source), YARD::CodeObjects::NamespaceObject)
       end
     end
   end
