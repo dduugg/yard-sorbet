@@ -432,7 +432,7 @@ RSpec.describe YARDSorbet::Handlers::SigHandler do
     end
 
     it 'parses void methods with proc params' do
-      expect(YARD::Registry.at('BlockDSL#initialize').tag(:return).types).to eq(['void'])
+      expect(YARD::Registry.at('BlockDSL#configure').tag(:return).types).to eq(['void'])
     end
 
     it 'handles omitting parens' do

@@ -330,7 +330,7 @@ class BlockDSL
       block: T.proc.params(arg0: T.all(String, PageWithURL)).returns(T.untyped),
     ).void
   }
-  def initialize(uri, dsl: nil, &block)
+  def configure(uri, dsl: nil, &block)
     @uri = uri
     @dsl = dsl
     @block = block
